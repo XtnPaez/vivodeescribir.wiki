@@ -1,1 +1,1 @@
-Welcome to the vivodeescribir wiki!
+Índice
