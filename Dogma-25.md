@@ -69,5 +69,59 @@ Testeá cómo se ve sin sonido, en vertical y sin logueo (modo incógnito).
 
 ---
 
-**Última actualización**: junio 2025  
-**Responsable**: [VivoDeEscribir](https://github.com/vivodeescribir)
+# Estrategia de Reutilización de Vivos en IG, TikTok y YouTube Shorts
+
+## Primera etapa: Vivos de 3 minutos en Instagram
+
+- Instagram es ideal para arrancar sin restricciones.
+- Los vivos permiten conexión directa con la audiencia.
+- Después del vivo, podés guardar el video para reutilizarlo.
+
+---
+
+## ¿Se puede subir el mismo contenido como Shorts en YouTube y videos en TikTok?
+
+**Sí, y es recomendable hacerlo, con matices:**
+
+### Regla clave: No es contenido repetido, es contenido adaptado.
+
+- Recortá los vivos de 3 minutos en clips de 30 a 60 segundos con un gancho fuerte al inicio.
+- Evitá incluir logos de Instagram o TikTok cuando subas a otras plataformas.
+- Editá subtítulos, música o texto para adaptar el video y evitar que se vea idéntico.
+
+---
+
+## Públicos de IG, TikTok y YouTube: ¿Son iguales?
+
+No, cada plataforma tiene un público y comportamiento diferente:
+
+| Plataforma      | Perfil de audiencia               | Comportamiento clave                          |
+|-----------------|---------------------------------|----------------------------------------------|
+| Instagram       | Más cercano, estético, emocional| Buscan conexión personal y contenido visual  |
+| TikTok          | Más joven, rápido, explorador    | Prefieren impacto rápido, humor y sorpresa   |
+| YouTube Shorts  | Público amplio, buscador de valor| Buscan contenido con valor y continuidad     |
+
+**Traducción práctica:**  
+- En IG te siguen porque sos vos.  
+- En TikTok, por videos que sorprenden o entretienen.  
+- En YouTube, por contenido valioso y repetible.
+
+---
+
+## ¿Qué hacer entonces?
+
+1. Grabá en vivo en Instagram.
+2. Guardá el video completo.
+3. Recortá clips clave para:
+   - Subir como Shorts a YouTube con títulos y hashtags relevantes (#EscriboEnVivo).
+   - Subir a TikTok con música o edición más dinámica.
+   - Opcionalmente, subir a IG Reels pero con edición distinta al vivo.
+
+**Consejo final:**  
+"Mismo contenido base, diferentes enfoques visuales y narrativos."
+
+---
+
+**Última actualización:** junio 2025  
+**Responsable:** [VivoDeEscribir](https://github.com/vivodeescribir)
+
